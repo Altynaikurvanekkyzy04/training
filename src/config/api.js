@@ -1,0 +1,1 @@
+export const MOCK_API_URL = 'https://6916fac1a7a34288a27f1c00.mockapi.io/workouts';
